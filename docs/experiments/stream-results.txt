@@ -1,0 +1,16 @@
+PASS v1 misses=12/12; rejected bad validation; v2 retained old cases
+OBSERVE v1 ((1, (0,)), (-1, (1,)), (1, (2,))) v2 ((1, (2,)), (1, (0, 3)), (-1, (1, 3)))
+EXPLORE error probes 0 false 0 single 0 double 0
+EXPLORE random probes 40 false 0 single 28 double 22
+EXPLORE unseen probes 40 false 0 single 30 double 23
+EXPLORE pairs probes 40 false 0 single 40 double 40
+BLIND even parity: 16/32 settings unseen, no missing pairs, no probe
+STREAM ordered bits/event=+0.1078 pair=4475/4477
+MATCHED ordered {'hit': 4475, 'miss': 2}
+STREAM renamed bits/event=+0.1078 pair=4475/4477
+STREAM reset bits/event=+0.0890 pair=875/4477
+STREAM shuffled bits/event=-0.0934 pair=210/998
+STREAM uniform bits/event=-0.0841 pair=50/615
+STREAM heartbeat bits/event=+0.1520 pair=2361/3415
+MATCHED heartbeat {'hit': 2337, 'interrupted': 1091, 'miss': 1049}
+LIVE stopped after 3 events

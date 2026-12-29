@@ -1,0 +1,27 @@
+PASS v1 misses=12/12; rejected bad validation; v2 retained old cases
+OBSERVE v1 ((1, (0,)), (-1, (1,)), (1, (2,))) v2 ((1, (2,)), (1, (0, 3)), (-1, (1, 3)))
+SAVED question with 4 rivals before measurement
+QUESTION [47, 25, 1, 8, 22] -> [47, 25, 1, 4, 22] predictions (1-based) [(1, 2, 106), (1, 4, 89), (2, 3, 106), (3, 4, 89)] observed 89
+FOLLOWUP (17, 19, 47, 29, 41) -> (17, 19, 1, 29, 41) predictions [-40, -57] observed -40 remaining 1
+family mode runs split_first cut_first correct_by_1 by_2 by_4 unresolved false total_probes
+step active 160 160 160 0 160 160 0 0 320
+step random 160 48 48 0 12 36 124 0 592
+step residual 160 132 132 0 28 96 64 0 544
+step split 160 160 160 0 160 160 0 0 320
+coupled active 160 160 160 0 160 160 0 0 320
+coupled random 160 112 112 0 52 140 20 0 472
+coupled residual 160 152 152 0 80 140 20 0 428
+coupled split 160 160 160 0 160 160 0 0 320
+table active 160 160 160 0 160 160 0 0 320
+table random 160 124 124 0 44 132 28 0 508
+table residual 160 132 132 0 56 144 16 0 476
+table split 160 160 160 0 160 160 0 0 320
+CONTROL history-switch new-axis 40
+CONTROL pre-challenge-wrong step 0
+CONTROL extra-step single 40
+CONTROL pre-challenge-wrong masked 23040
+CONTROL extra-masked refuted 40
+CONTROL quiet quiet 40
+CONTROL noise unexplained 40
+CONTROL three unexplained 40
+CONTROL dormant quiet 40

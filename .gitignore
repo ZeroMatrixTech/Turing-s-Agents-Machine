@@ -1,0 +1,20 @@
+# Runtime state and personal material
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+*.db
+*.db-*
+*.sqlite*
+*.jsonl
+*.pem
+*.key
+*.log
+.env
+.env.*
+lab-receipts/
+private/
+state/
+*.zip
+.DS_Store
